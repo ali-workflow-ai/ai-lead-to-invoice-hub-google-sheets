@@ -7,7 +7,9 @@ An all-in-one, lightweight **CRM & Automated Proposal/Invoice System** built dir
 - **AI Extraction & Reply Drafting:** Powered by Gemini AI to extract client details, project scope, and budget while drafting tailored replies.
 - **1-Click Branded PDF Proposals:** Generates clean PDF quotes/invoices using your company and sender details and sends them via Gmail.
 - **Full Ownership:** Runs 100% inside your own Google Drive & Gmail account with no recurring software lock-in.
-
+## 🎥 60-Second Demo Video (Before & After)
+Watch how incoming Gmail inquiries are filtered, analyzed by Gemini AI, and sent as branded PDF proposals in one click:
+👉 **[Watch the 60-Second Walkthrough on YouTube](https://youtu.be/zg-Tj5fql3E)**
 ## 📦 Done-For-You Installation Package
 Want this system installed and configured on your Google Workspace?
 - **Standard Setup ($199):** Full installation on your Google account, `AI/Inbox` and `AI/Done` Gmail labels, branding setup, and a walkthrough video.
