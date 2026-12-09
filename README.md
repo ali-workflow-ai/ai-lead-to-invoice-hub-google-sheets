@@ -9,7 +9,15 @@ An all-in-one, lightweight **CRM & Automated Proposal/Invoice System** built dir
 - **Full Ownership:** Runs 100% inside your own Google Drive & Gmail account with no recurring software lock-in.
 ## 🎥 60-Second Demo Video (Before & After)
 Watch how incoming Gmail inquiries are filtered, analyzed by Gemini AI, and sent as branded PDF proposals in one click:
-👉 **[Watch the 60-Second Walkthrough on YouTube](https://youtu.be/zg-Tj5fql3E)**
+👉 **[Watch the 60-Second Walkthrough on YouTube]<p align="center">
+  <a href="YOUR_CHECKOUT_OR_PRODUCT_LINK_HERE">
+    <img src="https://img.shields.io/badge/Get%20Instant%20Template-%2449-2ea44f?style=for-the-badge" alt="Get Instant Template">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://youtu.be/zg-Tj5fql3E">
+    <img src="https://img.shields.io/badge/Watch%2060s%20Demo-YouTube-ff0000?style=for-the-badge" alt="Watch 60s Demo">
+  </a>
+</p>
 ## 📦 Done-For-You Installation Package
 Want this system installed and configured on your Google Workspace?
 - **Standard Setup ($199):** Full installation on your Google account, `AI/Inbox` and `AI/Done` Gmail labels, branding setup, and a walkthrough video.
