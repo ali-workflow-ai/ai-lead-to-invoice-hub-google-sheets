@@ -20,5 +20,5 @@ Don't have time to run the daily routine yourself? After setup, I also offer sch
 
 ## 📩 Contact for Demo & Setup
 Want to see the 60-second demo or get set up? Reach out via:
-- **Email:** your-email@example.com
-- **Handle / Contact:** @YourHandle
+- **Email:** ali.2000115.aa@gmail.com
+- **Telegram ID @AK_A_333
